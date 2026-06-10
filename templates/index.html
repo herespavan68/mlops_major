@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Classification</title>
+</head>
+<body>
+
+<h2>Upload Face Image</h2>
+
+<form action="/predict" method="post" enctype="multipart/form-data">
+
+    <input type="file" name="image">
+
+    <button type="submit">
+        Predict
+    </button>
+
+</form>
+
+{% if prediction is defined %}
+<h3>
+Predicted Class: {{ prediction }}
+</h3>
+{% endif %}
+
+</body>
+</html>
